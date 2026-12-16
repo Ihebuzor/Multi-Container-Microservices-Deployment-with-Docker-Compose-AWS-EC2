@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+  maven-app:
+    build:
+      context: ./Maven
+      dockerfile: Dockerfile
+    container_name: maven-app
+    ports:
+      - "8080:8080"
+
+  html-app:
+    build:
+      context: ./HTML
+      dockerfile: Dockerfile
+    container_name: html-app
+    ports:
+      - "8086:80"
